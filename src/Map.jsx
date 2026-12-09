@@ -216,6 +216,8 @@ const afatet = {
   2471: { start: "2026-11-17", end: "2027-01-01" },
   1177: { start: "2026-11-17", end: "2027-01-01" },
   2455: { start: "2026-10-19", end: "2026-12-02" },
+  1524: { start: "2026-12-10", end: "2026-01-23" },
+  2711: { start: "2026-12-04", end: "2026-01-18" },
 
 
 };
@@ -635,7 +637,23 @@ export default function MapView() {
         type: "parcel",
       },
 
+      {
+        url: import.meta.env.BASE_URL + "geojson/PR2711MO_ZL_N.geojson",
+        type: "building",
+      },
+      {
+        url: import.meta.env.BASE_URL + "geojson/PR2711MO_ZL_P.geojson",
+        type: "parcel",
+      },
 
+      {
+        url: import.meta.env.BASE_URL + "geojson/VL1524DR_N.geojson",
+        type: "building",
+      },
+      {
+        url: import.meta.env.BASE_URL + "geojson/VL1524DR_P.geojson",
+        type: "parcel",
+      },
 
 
     ];
@@ -902,9 +920,9 @@ export default function MapView() {
                       "2216": { lat: 0, lng: -0.01 },
                       "2618": { lat: -0.01, lng: 0.03 },
 
-                      
+
                       // Zonat e reja
-                      "2471": { lat:-0.006, lng: -0.01},
+                      "2471": { lat: -0.006, lng: -0.01 },
                       "1177": { lat: 0, lng: -0.016 },
                       "1418": { lat: 0, lng: 0 },
                       "2455": { lat: -0.004, lng: -0.025 },

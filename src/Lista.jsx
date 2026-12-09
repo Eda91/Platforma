@@ -69,6 +69,8 @@ const afatetZK = {
   2471: { start: "2026-11-17", end: "2027-01-01" },
   1177: { start: "2026-11-17", end: "2027-01-01" },
   2455: { start: "2026-10-19", end: "2026-12-02" },
+  1524: { start: "2026-12-10", end: "2026-01-23" },
+  2711: { start: "2026-12-04", end: "2026-01-18" },
 };
 
 function isWithinDateRange(zkNumer) {
@@ -156,7 +158,8 @@ export default function Lista() {
       "PE2471LI_P.geojson", "PE1177BI_ND.geojson", "PE1177BI_P.geojson", "PE2427LE_ND.geojson",
       "PE2427LE_P.geojson", "KO3109QE_ND.geojson", "KO3109QE_P.geojson", "PR2455LI_ND.geojson",
       "PR2455LI_P.geojson", "VL2619MA_ND.geojson", "VL2619MA_P.geojson", "PR2563MA_ND.geojson",
-      "PR2563MA_P.geojson", "PR1418CO_ND.geojson", "PR1418CO_P.geojson", 
+      "PR2563MA_P.geojson", "PR1418CO_ND.geojson", "PR1418CO_P.geojson","PR2711MO_ZL_N.geojson",
+      "PR2711MO_ZL_P.geojson","VL1524DR_N.geojson","VL1524DR_P.geojson"
 
 
     ].map(f => import.meta.env.BASE_URL + "geojson/" + f);
